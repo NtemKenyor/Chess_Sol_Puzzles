@@ -29,7 +29,7 @@ IMG_HEIGHT     = HEADER_H + BOARD_SIZE + FOOTER_H      # 1350
 FLIP_FOR_BLACK = True     # show the board from the solver's side
 
 # ── Platform Settings ─────────────────────────────────────
-POST_TO_FACEBOOK = False
+POST_TO_FACEBOOK = True
 FB_AREA          = "10"
 # Was "reels" for video. Set this to whatever your API expects for a
 # normal picture post (use the value from your old picture script).
